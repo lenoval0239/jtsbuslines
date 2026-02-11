@@ -1,0 +1,35 @@
+.maplecreek,
+.moosejaw,
+.regina {
+  background-image: url(../assets/images/maplecreek.jpg);
+  background-position: center;
+  background-size: cover;
+  max-height: 500px;
+  min-height: 350px;
+  background-color: yellow;
+  border-radius: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  transition: transform 0.7s ease;
+}
+.maplecreek:hover,
+.moosejaw:hover,
+.regina:hover {
+  transform: scale(1.1);
+  filter: brightness(0.9);
+}
+.moosejaw {
+  background-image: url(../assets/images/moosejaw.webp);
+}
+.regina {
+  background-image: url(../assets/images/regina.webp);
+}
+.maplecreek h3,
+.moosejaw h3,
+.regina h3 {
+  color: white;
+  font-size: 2.5rem;
+  text-shadow: 5px 5px 8px black;
+}
